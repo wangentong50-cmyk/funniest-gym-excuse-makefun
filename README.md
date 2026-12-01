@@ -1,3 +1,7 @@
+[![make.fun · u-ronigrv-the-funniest-gym-excuse-59c7324c](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![rank](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/wangentong50-cmyk/funniest-gym-excuse-makefun/rank.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+[![reward](https://make.fun/badge/u-ronigrv-the-funniest-gym-excuse-59c7324c/wangentong50-cmyk/funniest-gym-excuse-makefun/reward.svg)](https://make.fun/bounty/u-ronigrv-the-funniest-gym-excuse-59c7324c?utm_source=github&utm_medium=readme&utm_campaign=u-ronigrv-the-funniest-gym-excuse-59c7324c)
+
 # The Funniest Gym Excuse
 
 [![Built with make.fun](https://make.fun/badge.svg)](https://make.fun)
