@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
 
 const LINE =
-  `I skipped the gym today because my muscles filed a formal complaint, citing unsafe working conditions and zero pay.`;
+  `I skipped the gym today because my muscles filed a formal complaint, citing unsafe working conditions, zero pay, and a complete lack of snacks.`;
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
