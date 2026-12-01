@@ -1,13 +1,16 @@
-// The Funniest Gym Excuse — make.fun entry.
-// Writes one original single-line entry to /output/entry.txt.
-import { mkdirSync, writeFileSync, chmodSync } from "node:fs";
+// The funniest excuse for skipping the gym, assembled from three
+// perfectly reasonable obstacles that all struck on the same day.
+// The couch, it should be noted, has now involved lawyers.
+import * as fs from "node:fs";
 
-const LINE =
-  `I skipped the gym today because my muscles filed a formal complaint, citing unsafe working conditions, zero pay, and a complete lack of snacks.`;
+const obstacles = [
+  "my workout clothes were in the wash",
+  "my motivation expired last Tuesday",
+  "the couch filed a restraining order",
+];
 
-mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", LINE, { encoding: "utf8", mode: 0o644 });
-chmodSync("/output/entry.txt", 0o644);
-console.log(`Wrote ${LINE.length} chars to /output/entry.txt`);
-console.log(LINE);
-// Entry written: one line, UTF-8, inside the competition's character gate.
+const line = `I would have gone to the gym, but ${obstacles[0]}, ${obstacles[1]}, and ${obstacles[2]}.`;
+
+fs.mkdirSync("/output", { recursive: true });
+fs.writeFileSync("/output/entry.txt", line, "utf8");
+console.log(line);
